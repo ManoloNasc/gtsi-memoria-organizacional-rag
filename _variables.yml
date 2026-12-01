@@ -31,6 +31,12 @@ artigo:
       da memória organizacional e geração, comunicação e documentação de informações destinadas à tomada de decisão?
     qs4: Quais requisitos de governança e quais lacunas de pesquisa devem ser considerados para a aplicação dessas
       soluções em processos administrativos de organizações educacionais?
+  revisao_20261130:
+    questao_central: O que a literatura científica recuperada indica sobre o uso da IAG apoiada por RAG como complemento aos sistemas de informação na recuperação contextual da memória organizacional e no apoio à tomada de decisão em processos administrativos, com foco nas possibilidades de aplicação em processos administrativos educacionais?
+    objetivo_geral: Analisar, por meio da bibliometria e da revisão sistemática da literatura, a produção científica recuperada sobre o uso da IAG apoiada por RAG na recuperação contextual da memória organizacional e na geração, comunicação e documentação de informações para apoiar decisões em processos administrativos. Examinar as aplicações, os benefícios, as limitações, os riscos e os requisitos de governança reportados, com atenção às evidências diretas e às possibilidades de aplicação em processos administrativos educacionais.
+    proposicao: A literatura examinada tende a caracterizar a IAG apoiada por RAG como uma camada potencialmente complementar aos sistemas de informação existentes, capaz de apoiar a recuperação contextual da memória organizacional e a geração, comunicação e documentação de informações para apoiar decisões administrativas. Para processos administrativos educacionais, proponho examinar essa possibilidade à luz da qualidade, atualidade e governança das fontes, da rastreabilidade das respostas e da revisão humana.
+    proposicao_resumida: A literatura aponta a IAG com RAG como camada potencialmente complementar aos sistemas de informação. Em processos administrativos educacionais, importa avaliar fontes, rastreabilidade e revisão humana.
+    objetivo_resumido: Analisar a produção científica recuperada e sintetizar aplicações, resultados, riscos e governança, com atenção aos processos administrativos educacionais.
 metodo:
   tipo: Estudo bibliométrico combinado com Revisão Sistemática da Literatura
   bases: Scopus, Web of Science e SciELO

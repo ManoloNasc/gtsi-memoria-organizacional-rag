@@ -77,7 +77,7 @@ A IAG apoiada por RAG é, portanto, tratada como **possibilidade tecnológica a 
 
 A questão central do estudo é:
 
-> **{{< var artigo.questao_central >}}**
+> **{{< var artigo.revisao_20261130.questao_central >}}**
 
 Para operacionalizar a investigação, a questão central é desdobrada em quatro questões secundárias:
 
@@ -99,13 +99,13 @@ Para operacionalizar a investigação, a questão central é desdobrada em quatr
 
 ## Proposição orientadora
 
-> **{{< var artigo.proposicao >}}**
+> **{{< var artigo.revisao_20261130.proposicao >}}**
 
 A proposição funciona como orientação para a busca e a análise, não como hipótese submetida a aceitação ou rejeição estatística. A conclusão retoma a proposição à luz da síntese e explicita as condições e os limites das evidências.
 
 ## Objetivos
 
-O objetivo geral é **analisar, por meio de estudo bibliométrico e Revisão Sistemática da Literatura, como a Inteligência Artificial Generativa apoiada por RAG vem sendo aplicada à recuperação da memória organizacional e à geração, comunicação e documentação de informações destinadas ao apoio à tomada de decisão em processos administrativos, com atenção às possibilidades de aplicação em organizações educacionais**.
+{{< var artigo.revisao_20261130.objetivo_geral >}}
 
 Os objetivos específicos são:
 
@@ -122,6 +122,8 @@ Os objetivos específicos são:
 : Correspondência entre objetivos, questões e procedimentos. {#tbl-objetivos tbl-colwidths="[51, 20, 29]"}
 
 ## Relevância e contribuição do estudo
+
+Na TALIS 2024, docentes brasileiros em tempo integral relataram dedicar, em média, 2,6 horas semanais ao trabalho administrativo [@ocde2025talisbrasil]. Em levantamento de 2023 realizado nas redes da UNESCO com mais de 450 escolas e universidades, menos de 10% das instituições respondentes relataram ter políticas ou orientações formais sobre IAG [@unesco2023orientacoesia]. Esses dados contextualizam o trabalho administrativo de docentes e a governança institucional da IAG. Entre as 33 publicações incluídas, identifiquei cinco com contexto educacional direto. Esse resultado sugere uma lacuna no conjunto recuperado e motiva uma busca futura direcionada à administração educacional.
 
 Do ponto de vista científico, o estudo aproxima uma literatura consolidada sobre sistemas de informação, conhecimento e memória organizacional de uma produção recente sobre modelos de linguagem e RAG. A existência e a extensão dessa articulação não são tratadas como lacuna já comprovada; constituem objetos a serem verificados pela bibliometria e pela RSL. Revisões estruturadas permitem organizar conhecimentos dispersos, avaliar o estado de um campo e identificar questões que demandam investigação adicional [@snyder2019literature].
 
@@ -189,7 +191,7 @@ O estudo é classificado como pesquisa bibliográfica de orientação aplicada, 
 
 A bibliometria responde prioritariamente à QS1 por meio de indicadores descritivos e relacionais. Empreguei a RSL nas QS2, QS3 e QS4 para identificar, avaliar, organizar e sintetizar aplicações, benefícios, limitações, riscos, requisitos de governança e lacunas.
 
-A pesquisa é conduzida por protocolo previamente estruturado. O relato da identificação, seleção e inclusão dos estudos segue as orientações aplicáveis do PRISMA 2020, enquanto o registro das estratégias de busca observa o PRISMA-S [@page2021prisma; @page2021prismaexplained; @rethlefsen2021prismas].
+Conduzi a RSL com protocolo previamente estruturado e usei Kitchenham e Charters como referência para planejamento, seleção, avaliação, extração e síntese [@kitchenham2007guidelines]. Usei o PRISMA 2020 para o relato transparente da revisão e o PRISMA-S para o relato das buscas [@page2021prisma; @page2021prismaexplained; @rethlefsen2021prismas]. Usei IA como apoio à tradução, elaboração de propostas e organização dos registros. Tomei as decisões após examinar as propostas da IA, sem cegamento ou segundo avaliador humano independente [@flemyng2025position].
 
 O desenho integrou duas análises. Após as buscas, normalizei e dedupliquei os registros. A mesma base de 53 documentos alimentou a bibliometria e a seleção da RSL. Na revisão, calibrei a aplicação dos critérios em dez registros, completei a triagem dos demais, busquei os textos e decidi a elegibilidade. Em seguida, avaliei a qualidade, consolidei a extração e sintetizei as evidências. Integrei os resultados na discussão, mantendo as unidades de análise de cada etapa.
 

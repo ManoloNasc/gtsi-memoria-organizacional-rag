@@ -786,34 +786,34 @@ execute:
 ## O projeto
 
 <div class="project-title-clean">
-<span class="label">Título provisório</span>
+<span class="label">Título do artigo</span>
 <strong>{{< var artigo.titulo >}}</strong>
 </div>
 
 <div class="kicker">Questão central</div>
 
 <div class="question">
-Quais benefícios, limitações, riscos e requisitos de governança a literatura identifica no uso da IAG apoiada por RAG como complemento aos sistemas de informação para recuperar a memória organizacional e apoiar decisões administrativas?
+{{< var artigo.revisao_20261130.questao_central >}}
 </div>
 
 :::: {.columns}
 ::: {.column width="50%"}
 <div class="flat-column">
 <h3>Proposição orientadora</h3>
-<p>{{< var artigo.proposicao_resumida >}}</p>
+<p>{{< var artigo.revisao_20261130.proposicao_resumida >}}</p>
 </div>
 :::
 
 ::: {.column width="50%"}
 <div class="flat-column">
 <h3>Objetivo</h3>
-<p>Analisar a produção recuperada e sintetizar aplicações, benefícios, limitações, riscos e requisitos de governança, com atenção ao contexto educacional.</p>
+<p>{{< var artigo.revisao_20261130.objetivo_resumido >}}</p>
 </div>
 :::
 ::::
 
 <div class="evidence-line">
-OE1 e QS1: bibliometria · OE2–OE3 e QS2–QS4: revisão sistemática
+2,6 h semanais de trabalho administrativo relatadas por docentes brasileiros em tempo integral [@ocde2025talisbrasil]. Cinco das 33 publicações incluídas têm contexto educacional direto.
 </div>
 
 <div class="objectives">
@@ -873,7 +873,7 @@ Pesquisa bibliográfica aplicada, exploratória e descritiva, com abordagem quan
 
 <div class="flow compact"><div class="step">Busca<small>75 → 53</small></div><div class="arrow">→</div><div class="step">Bibliometria<small>Concluída</small></div><div class="arrow">→</div><div class="step">Triagem<small>Concluída</small></div><div class="arrow">→</div><div class="step">Textos completos<small>39 fontes consultadas</small></div><div class="arrow">→</div><div class="step">Qualidade e extração</div><div class="arrow">→</div><div class="step">Síntese</div></div>
 
-<div class="evidence-line">IA apoia tradução, parecer e organização; eu confiro as evidências e decido. Não substitui um segundo pesquisador humano. PRISMA orienta o relato. [@page2021prisma; @flemyng2025position]</div>
+<div class="evidence-line">Kitchenham e Charters orientam a condução da RSL. O PRISMA 2020 orienta o relato e o PRISMA-S detalha o relato da busca. A IA apoia tarefas e a decisão é minha. [@kitchenham2007guidelines; @page2021prisma; @rethlefsen2021prismas; @flemyng2025position]</div>
 
 ## Bibliometria {.short-slide .biblio-slide}
 
@@ -891,7 +891,7 @@ Pesquisa bibliográfica aplicada, exploratória e descritiva, com abordagem quan
 
 ## Revisão Sistemática da Literatura — apoio da IA {.ai-slide}
 
-<div class="statement"><strong>Condução individual com responsabilidade humana.</strong> Human-in-the-loop: eu leio, confiro as evidências, corrijo interpretações e decido. A IA apoia a compreensão e a organização; não é segundo pesquisador.</div>
+<div class="statement"><strong>Condução individual com responsabilidade humana.</strong> Human-in-the-loop: eu leio, confiro as evidências, corrijo interpretações e decido. Uso IA para apoiar a tradução, a elaboração de propostas e a organização. Minha avaliação ocorre após exposição às propostas da IA, sem cegamento ou segundo avaliador humano independente.</div>
 
 <div class="ai-cycle">
 <div class="flow">
@@ -1098,6 +1098,16 @@ Pesquisa bibliográfica aplicada, exploratória e descritiva, com abordagem quan
 
 <div class="evidence-line">As 33 publicações incluem estudos primários e secundários. Ganhos técnicos locais não estabelecem aumento geral de produtividade ou melhoria da qualidade decisória.</div>
 
+## Publicações da RSL por tópico {.short-slide .rsl-novos-dados #publicacoes-rsl-por-topico}
+
+| Tópico | Publicação da RSL | Contribuição para a síntese |
+|:-------------------------|:---------------------|:--------------------------------------------------|
+| Complementaridade e revisão humana | [Prencipe et al. (2026)](https://doi.org/10.1016/j.chbr.2026.101253) · DOC_0002 | Minutas em fluxo administrativo com revisão humana. Economia de tempo autorrelatada. |
+| Qualidade da tarefa | [Löwhagen et al. (2025)](https://doi.org/10.1080/00207543.2025.2527368) · DOC_0017 | Teste controlado com 19 empregados. O resultado se refere à qualidade da tarefa avaliada. |
+| Curadoria e rastreabilidade | [Bailo et al. (2026)](https://doi.org/10.1007/s12145-026-02197-5) · DOC_0044 | Curadoria institucional do acervo científico e rastreabilidade das fontes. |
+| Contexto universitário | [Dreyer (2026)](https://doi.org/10.1515/iwp-2026-3007) · DOC_0023 | Guia institucional na Humboldt de Berlim, sem ensaio próprio de impacto no texto consultado. |
+| Sustentabilidade ambiental | [Zhang et al. (2026)](https://doi.org/10.3390/su18168397) · DOC_0005 | Cenários industriais simulados de energia e efluentes. Impacto real segue em aberto. |
+
 ## Alternativas e complementaridades ao RAG {.short-slide .rsl-novos-dados}
 
 | Estratégia | Como pode combinar com RAG | O que foi avaliado |
@@ -1118,9 +1128,9 @@ Pesquisa bibliográfica aplicada, exploratória e descritiva, com abordagem quan
 |:---|:---|
 | **QS1 · OE1 — Mapear a produção** | A bibliometria caracterizou 53 documentos. A produção recuperada concentrou-se em 2026 até a data de corte, distribuiu-se por 47 fontes e dependeu da cobertura da Scopus. |
 | **QS2 e QS3 · OE2 — Sintetizar aplicações e resultados** | A revisão de 33 publicações identificou usos em consultas, elaboração de minutas e reúso de conhecimento. Os ganhos observados se referem às tarefas avaliadas. |
-| **QS4 · OE3 — Identificar requisitos e lacunas** | Curadoria das fontes, documentação e revisão humana orientam a aplicação. A transferência para a administração educacional requer avaliação no contexto de uso. |
+| **QS4 · OE3 — Identificar requisitos e lacunas** | Cinco publicações têm contexto educacional direto. Curadoria, documentação e revisão humana orientam a avaliação em processos administrativos educacionais. |
 
-<div class="discussion-box"><strong>RESPOSTA À QUESTÃO CENTRAL</strong><span>A evidência indica que a IAG apoiada por RAG pode complementar os sistemas de informação em tarefas específicas. O efeito sobre a produtividade geral e a qualidade das decisões ainda precisa ser medido.</span></div>
+<div class="discussion-box"><strong>RESPOSTA À QUESTÃO CENTRAL</strong><span>A literatura recuperada indica que a IAG apoiada por RAG pode complementar os sistemas de informação em tarefas administrativas específicas. A aplicação em processos administrativos educacionais requer avaliação situada.</span></div>
 
 ## Limitações e futuros estudos {.short-slide .limitacoes-separadas}
 
